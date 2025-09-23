@@ -63,7 +63,7 @@ const Home = () => {
       {/* Content */}
       <SafeAreaView style={styles.container}>
         <View style={styles.card}>
-          <Text style={styles.title}>FITORY GOALS</Text>
+          <Text style={styles.title}>FITORY</Text>
 
           <Animated.View style={[styles.animatedButton, { backgroundColor: animatedGreenYellow }]}>
             <Pressable style={{ width: "100%", alignItems: "center" }} onPress={() => handleAuthCheck("/goals")}>
